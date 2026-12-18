@@ -1003,3 +1003,52 @@ table { display: block; overflow-x: auto; white-space: normal; }
 
 /* centred note under the databook download button */
 .form-note.download-note { text-align: center; max-width: 640px; margin: 1.25rem auto 0; font-size: .95rem; }
+
+/* Transaction advisory homepage */
+.deal-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(2rem, 6vw, 5rem);
+}
+.deal-intro { padding: clamp(2.75rem, 6vw, 5rem) 0; text-align: left; }
+.deal-intro .deal-grid { align-items: center; }
+.deal-intro h1 { font-size: clamp(2.15rem, 4.2vw, 3.65rem); line-height: 1.1; }
+.deal-intro .btn { margin: .25rem .4rem .25rem 0; padding: .8em 1.1em; }
+.deal-label {
+    display: block;
+    margin-bottom: 1rem;
+    color: #775822;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .11em;
+    text-transform: uppercase;
+}
+.deal-intro .deal-label { color: #e5c78b; }
+.deal-note {
+    background: white;
+    color: var(--ink);
+    padding: clamp(1.1rem, 3vw, 2.25rem);
+    border-top: 4px solid var(--gold);
+    border-radius: var(--radius);
+}
+.deal-note .deal-label { color: #775822; }
+.deal-note h2 { color: var(--navy); font-size: 1.65rem; }
+.deal-note p { font-size: 1rem; color: var(--body); margin: .8rem 0 0; }
+.deal-note dl { margin: 1.1rem 0; font-variant-numeric: tabular-nums; }
+.deal-note dl div { display: flex; justify-content: space-between; gap: .6rem; padding: .45rem 0; }
+.deal-note dd { margin: 0; }
+.deal-note dl div:last-child { border-top: 1px solid var(--gold); font-weight: 700; }
+.deal-tint { background: var(--paper-2); }
+.deal-block { padding-block: clamp(2.5rem, 5vw, 4.5rem); }
+.deal-block h2 { margin-bottom: 1.35rem; }
+.deal-block p { margin: .8rem 0 1.1rem; }
+.deal-block a { font-weight: 600; color: var(--navy-2); text-decoration: underline; text-underline-offset: .22em; }
+.deal-block a:hover { color: #775822; }
+@media (max-width: 860px) {
+    .deal-grid { grid-template-columns: minmax(0, 1fr); }
+    .deal-intro p { margin-inline: 0; }
+}
+@media (min-width: 769px) and (max-width: 960px) {
+    header nav.site-nav ul { gap: 1em; }
+    header nav.site-nav a { font-size: .85rem; }
+}

@@ -52,8 +52,8 @@
     <section class="hero">
         <div class="container">
             <div class="breadcrumb"><a href="/">Home</a> / <span aria-current="page">Contact</span></div>
-            <h1>Tell us what needs to be deal-ready</h1>
-            <p>Share the scope, timeline, and current data state. We will respond within 1 business day with the best next step for a databook, due diligence pack or working capital analysis. Prefer email? Write to <a href="mailto:abhishek.bhandari@zionadvisor.com"><strong>abhishek.bhandari@zionadvisor.com</strong></a> &mdash; that reaches Abhishek Bhandari directly.</p>
+            <h1>Request a call or discuss a deal</h1>
+            <p>For a 20-minute introduction, suggest two times and your time zone. For a project enquiry, describe the scope and deadline without identifying the target. We will reply within one business day. Prefer email? Write to <a href="mailto:abhishek.bhandari@zionadvisor.com"><strong>abhishek.bhandari@zionadvisor.com</strong></a> &mdash; that reaches Abhishek Bhandari directly.</p>
         </div>
     </section>
 
@@ -61,13 +61,13 @@
         <div class="container">
             <h2>What to Expect</h2>
             <ul style="text-align:left;">
-                <li>Confidential intake for finance files, transaction context, and operating data.</li>
+                <li><a href="/security/">Review our confidentiality process</a> before sharing any files.</li>
                 <li>Fast triage for urgent requests &mdash; a first-cut databook inside 72 hours where scope allows.</li>
                 <li>A clear recommendation on deliverables, required source files, timeline, and review gates.</li>
             </ul>
 
             <form id="contact-form" class="form-panel" method="POST" novalidate>
-                <h2>Project Intake</h2>
+                <h2>How can we help?</h2>
                 <input type="hidden" name="_subject" value="New Zion Advisor Inquiry">
                 <div class="form-field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required data-fs-field></div>
                 <div class="form-field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required data-fs-field></div>
@@ -84,6 +84,8 @@
                 <div class="form-field"><label for="f-type">Project type</label>
                     <select id="f-type" name="project_type">
                         <option>Select project type</option>
+                        <option>20-minute introductory call</option>
+                        <option>Sample databook walkthrough</option>
                         <option>Buy-side due diligence / QoE</option>
                         <option>Vendor due diligence / sell-side databook</option>
                         <option>White-label support for an advisory firm</option>
@@ -91,7 +93,7 @@
                         <option>Other</option>
                     </select>
                 </div>
-                <div class="form-field"><label for="f-msg">What should we know?</label><textarea id="f-msg" name="message" data-fs-field></textarea></div>
+                <div class="form-field"><label for="f-msg">Scope or preferred meeting times and time zone</label><textarea id="f-msg" name="message" data-fs-field></textarea></div>
                 <button type="submit" class="btn" data-event="form_submit_contact" data-fs-submit-btn>Send message</button>
                 <div class="form-status form-note" data-fs-success data-fs-error role="status" hidden></div>
                 <p class="form-note">We reply within one business day and use your details only to respond to you &mdash; see our <a href="/privacy/">privacy notice</a>. Please do not upload sensitive files through this form. We will arrange a secure intake path if files are needed.</p>
