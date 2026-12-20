@@ -16,9 +16,6 @@
     <meta name="twitter:description" content="Tell us what needs to be deal-ready. Share scope, timeline and current data state — we respond within 1 business day. NDA-first confidential intake.">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Fira+Sans:wght@400;700&display=swap" rel="stylesheet">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Zion Advisor", "url": "https://www.zionadvisor.com/", "logo": "https://www.zionadvisor.com/assets/logo.png", "description": "Boutique consulting practice for M&A databooks, financial due diligence, investor-grade models and AI finance automation.", "areaServed": ["India", "MENA", "APAC"], "sameAs": ["https://www.linkedin.com/company/zion-advisor/"], "contactPoint": {"@type": "ContactPoint", "email": "abhishek.bhandari@zionadvisor.com", "contactType": "sales", "name": "Abhishek Bhandari", "availableLanguage": ["en"]}}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Zion Advisor", "url": "https://www.zionadvisor.com/", "image": "https://www.zionadvisor.com/assets/logo.png", "description": "M&A databooks, financial due diligence, financial modelling and AI finance automation for founders, PE/VC funds and institutions.", "areaServed": ["Sweden", "Norway", "Denmark", "Finland", "United Kingdom", "Europe", "India", "MENA", "APAC"], "email": "abhishek.bhandari@zionadvisor.com", "address": {"@type": "PostalAddress", "addressLocality": "Gurugram", "addressRegion": "Haryana", "addressCountry": "IN"}}</script>
     <script type="application/ld+json">
@@ -39,7 +36,7 @@
                 <ul>
                     <li><a href="/services/">Services</a></li>
                     <li><a href="/clients/">Clients</a></li>
-                    <li><a href="/nordics/">Nordics</a></li>
+                    <li><a href="/geographies/">Geographies</a></li>
                     <li><a href="/resources/sample-databook/">Sample Databook</a></li>
                     <li><a href="/insights/">Insights</a></li>
                     <li><a href="/about/">About</a></li>
@@ -52,8 +49,8 @@
     <section class="hero">
         <div class="container">
             <div class="breadcrumb"><a href="/">Home</a> / <span aria-current="page">Contact</span></div>
-            <h1>Tell us what needs to be deal-ready</h1>
-            <p>Share the scope, timeline, and current data state. We will respond within 1 business day with the best next step for a databook, due diligence pack or working capital analysis. Prefer email? Write to <a href="mailto:abhishek.bhandari@zionadvisor.com"><strong>abhishek.bhandari@zionadvisor.com</strong></a> &mdash; that reaches Abhishek Bhandari directly.</p>
+            <h1>Request a call or discuss a deal</h1>
+            <p>For a 20-minute introduction, suggest two times and your time zone. For a project enquiry, describe the scope and deadline without identifying the target. We will reply within one business day. Prefer email? Write to <a href="mailto:abhishek.bhandari@zionadvisor.com"><strong>abhishek.bhandari@zionadvisor.com</strong></a> &mdash; that reaches Abhishek Bhandari directly.</p>
         </div>
     </section>
 
@@ -61,13 +58,13 @@
         <div class="container">
             <h2>What to Expect</h2>
             <ul style="text-align:left;">
-                <li>Confidential intake for finance files, transaction context, and operating data.</li>
+                <li><a href="/security/">Review our confidentiality process</a> before sharing any files.</li>
                 <li>Fast triage for urgent requests &mdash; a first-cut databook inside 72 hours where scope allows.</li>
                 <li>A clear recommendation on deliverables, required source files, timeline, and review gates.</li>
             </ul>
 
             <form id="contact-form" class="form-panel" method="POST" novalidate>
-                <h2>Project Intake</h2>
+                <h2>How can we help?</h2>
                 <input type="hidden" name="_subject" value="New Zion Advisor Inquiry">
                 <div class="form-field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required data-fs-field></div>
                 <div class="form-field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required data-fs-field></div>
@@ -84,6 +81,8 @@
                 <div class="form-field"><label for="f-type">Project type</label>
                     <select id="f-type" name="project_type">
                         <option>Select project type</option>
+                        <option>20-minute introductory call</option>
+                        <option>Sample databook walkthrough</option>
                         <option>Buy-side due diligence / QoE</option>
                         <option>Vendor due diligence / sell-side databook</option>
                         <option>White-label support for an advisory firm</option>
@@ -91,7 +90,7 @@
                         <option>Other</option>
                     </select>
                 </div>
-                <div class="form-field"><label for="f-msg">What should we know?</label><textarea id="f-msg" name="message" data-fs-field></textarea></div>
+                <div class="form-field"><label for="f-msg">Scope or preferred meeting times and time zone</label><textarea id="f-msg" name="message" data-fs-field></textarea></div>
                 <button type="submit" class="btn" data-event="form_submit_contact" data-fs-submit-btn>Send message</button>
                 <div class="form-status form-note" data-fs-success data-fs-error role="status" hidden></div>
                 <p class="form-note">We reply within one business day and use your details only to respond to you &mdash; see our <a href="/privacy/">privacy notice</a>. Please do not upload sensitive files through this form. We will arrange a secure intake path if files are needed.</p>
@@ -136,7 +135,7 @@
             <div class="footer-col">
                 <div class="footer-brand">
                     <img src="/assets/logo.png" alt="Zion Advisor">
-                    <p class="footer-tagline">Senior-led transaction advisory and financial due diligence across the Nordics.</p>
+                    <p class="footer-tagline">Senior-led transaction advisory and financial due diligence across India, the Nordics and Europe.</p>
                 </div>
                 <p class="footer-location">Gurgaon, India — Global remote delivery</p>
                 <p><a href="mailto:abhishek.bhandari@zionadvisor.com">abhishek.bhandari@zionadvisor.com</a></p>
@@ -156,10 +155,12 @@
             <div class="footer-col">
                 <h4>Geographies</h4>
                 <ul>
+                    <li><a href="/geographies/">India</a></li>
                     <li><a href="/nordics/sweden/">Sweden</a></li>
                     <li><a href="/nordics/norway/">Norway</a></li>
                     <li><a href="/nordics/denmark/">Denmark</a></li>
                     <li><a href="/nordics/finland/">Finland</a></li>
+                    <li><a href="/geographies/">Europe &amp; UK</a></li>
                 </ul>
             </div>
             <div class="footer-col">
