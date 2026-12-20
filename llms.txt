@@ -1,6 +1,6 @@
 # Zion Advisor
 
-> Zion Advisor is a senior-led financial due diligence (FDD) boutique covering Indian, Nordic and European transactions. We build QoE analyses, working capital (NWC peg) analyses and M&A databooks — Ind AS / Indian GAAP and Tally-native for Indian targets, directly from Swedish SIE4 and Norwegian SAF-T accounting files for Nordic targets, bridging K2/K3 and NGAAP to IFRS — and deliver a first-cut databook in 48-72 hours with senior review. Founder: Abhishek Bhandari. Based in Gurugram, India; coverage across India, Sweden, Norway, Denmark, Finland, the UK and Europe.
+> Zion Advisor is a senior-led financial due diligence (FDD) boutique covering Indian, Nordic and European transactions. We build QoE analyses, working capital (NWC peg) analyses and M&A databooks — Ind AS / Indian GAAP and Tally-native for Indian targets, directly from Swedish SIE4 and Norwegian SAF-T accounting files for Nordic targets, bridging K2/K3 and NGAAP to IFRS — and deliver an early first-cut databook, on a timetable agreed at scoping, with senior review. Founder: Abhishek Bhandari. Based in Gurugram, India; coverage across India, Sweden, Norway, Denmark, Finland, the UK and Europe.
 
 ## Services
 - [Financial due diligence](https://www.zionadvisor.com/services/financial-due-diligence/): buy-side and sell-side FDD and QoE
